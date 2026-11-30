@@ -1,3 +1,13 @@
+- title: 'Gitting Together: Version Control for Health Economic and Trial Analyses with Git, GitHub and R (with Wael Mohammed)'
+  venue: Warwick Clinical Trials Unit, University of Warwick (CHEW seminar)
+  date: '2026-11-26'
+  tags:
+  - R
+  - Version control
+  - Open research
+  links:
+  - type: slides
+    file: Warwick_2026_Gitting_Together.pdf
 - title: 'Git-ing Together: How to use GitHub to collaborate internally and externally'
   venue: SMDM Open-Source Modeling SIG webinar
   date: '2026-11-24'
