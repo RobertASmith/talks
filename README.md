@@ -30,6 +30,7 @@ To preview the site locally: `bundle install && bundle exec jekyll serve`, then 
 <!-- talks:start -->
 | Title | Institution | Date | Link |
 | ----- | ----------- | ---- | ---- |
+| Gitting Together: Version Control for Health Economic and Trial Analyses with Git, GitHub and R (with Wael Mohammed) | Centre for Health Economics at Warwick (CHEW) seminar, University of Warwick | 26/11/2026 |  |
 | Git-ing Together: How to use GitHub to collaborate internally and externally | SMDM Open-Source Modeling SIG webinar | 24/11/2026 | [slides](https://github.com/RobertASmith/talks/blob/master/SMDM_SIG_2026_Gitting_Together.pdf) |
 | Unlocking Efficiency in HEOR: Automated Reporting and AI Integration (workshop with Carina Behr & Robert Hettle) | ISPOR South Africa Chapter Conference 2026 | 20/10/2026 | [recording](https://www.isporsa.co.za/#/annual-conference) |
 | Improving the evidence-base for Health Economic Models with Structured Expert Elicitation (with Lucy Watson) | Young-NVTAG webinar | 16/09/2026 | [slides](https://github.com/RobertASmith/talks/blob/master/Young_NVTAG_2026_Structured_Expert_Elicitation.pdf) |
